@@ -1,0 +1,18 @@
+[package]
+name = "suprabbys-backend"
+version = "0.1.0"
+edition = "2021"
+# backend/src/main.rs is the root `suprabbys` binary; do not also build it
+# as a second, auto-discovered binary of this library crate.
+autobins = false
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+# Exact versions already in frontend/src-tauri/Cargo.lock and the local cargo
+# cache: adding them downloads nothing new.
+serde_json = "=1.0.157"
+libc = "=0.2.191"
+
+[lib]
+name = "suprabbys_backend"
+path = "src/lib.rs"

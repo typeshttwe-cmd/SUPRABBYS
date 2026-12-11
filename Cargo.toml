@@ -1,0 +1,20 @@
+[package]
+name = "suprabbys"
+version = "0.1.0"
+edition = "2021"
+description = "Linux Android gaming runtime manager"
+
+[[bin]]
+name = "suprabbys"
+path = "backend/src/main.rs"
+
+[workspace]
+members = ["backend"]
+# Plain `cargo test` / `cargo build` cover the CLI package and the backend
+# library (where the tests live), not only the root package.
+default-members = [".", "backend"]
+exclude = ["frontend/src-tauri"]
+resolver = "2"
+
+[dependencies]
+suprabbys-backend = { path = "backend" }

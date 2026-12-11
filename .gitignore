@@ -1,0 +1,23 @@
+# Rust
+/target/
+/frontend/src-tauri/target/
+/frontend/src-tauri/gen/schemas/
+**/*.rs.bk
+
+# Frontend dependencies/build products
+/frontend/node_modules/
+/frontend/dist/
+/frontend/.vite/
+
+# Local editor and environment data
+.idea/
+.vscode/
+.env
+.env.*
+!.env.example
+*.swp
+*.log
+
+# Local runtime profiles and benchmark output
+profiles/
+benchmarks/
